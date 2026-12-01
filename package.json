@@ -1,0 +1,19 @@
+{
+  "name": "health",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A lifelong personal health record and connected healthcare platform.",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {},
+  "engines": {
+    "node": ">=22"
+  },
+  "allowScripts": {
+    "prisma@7.10.1": true,
+    "@prisma/engines@7.10.1": true,
+    "esbuild@0.28.2": true
+  }
+}
